@@ -1,0 +1,4 @@
+# Welcome to the -KimberleyHistoryHack wiki!
+##(DV_BoAB - Hacking North Australian History for the Kununurra Museum :^)
+
+Well here goes for my first coding effort on GitHub, having hopefully, successfully hacked @Wragge (Tim Sherratt :^)'s very cool 'Headline Roulette', a history game, where you must guess the date of the article. So I have hacked and snipped and added new words to make a new, North Australian history (hopefully) version, of tim's great work. Infact I am surprised that it would appear that mine is the only fork, as in nobody else has attempted to use this, and I must tell you this was my first coding effort, joining GitHub and Atom to knock this up. Hope you enjoy - DV_BoAB (Andrew Barker for KHS :^)
