@@ -1,4 +1,4 @@
-#`#`KimberleyHistoryCasino - 
+# KimberleyHistoryCasino
 ## For the best History Roulette North of the 26th Parallel (South Latitude - & It's FREE! :^)
 
 Try your luck at https://github.com/KununurraMuseum/-KimberleyHistoryHack/-KimberleyHistoryCasino
